@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SARA AI</string>
+    <string name="accessibility_service_label">SARA AI Helper Service</string>
+    <string name="accessibility_service_description">Allows SARA AI voice assistant to perform voice-requested system navigation actions such as going Home, going Back, or opening Recent Apps hands-free.</string>
+</resources>

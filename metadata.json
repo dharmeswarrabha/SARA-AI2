@@ -1,0 +1,6 @@
+{
+  "name": "SARA AI",
+  "description": "Futuristic Android voice assistant with natural language intelligence, speech recognition, TTS, and device control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
